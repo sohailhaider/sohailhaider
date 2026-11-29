@@ -10,6 +10,10 @@ LinkedIn: <a target="_blank" href="https://www.linkedin.com/in/sohailhaider/">So
 - 😄 Pronouns: he/him/his
 - ⚡ Fun fact: Full time DOTA/WoW & cricket lover.
 
+- Side Project:
+  - AI Tool to fire up your job search: https://useapplai.com
+  - A Simple Draw Board, smooth as butter :) : https://sohailhaider.github.io/drawer/
+
 ### My Github Stats:
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=sohailhaider&show_icons=true&theme=radical&count_private=true&line_height=46" />
