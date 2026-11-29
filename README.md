@@ -1,4 +1,10 @@
-[![trophy](https://github-profile-trophy.vercel.app/?username=sohailhaider&margin-w=15&margin-h=15&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
+
+
+### Side Projects:
+  - A Simple Draw Board, smooth as butter: https://sohailhaider.github.io/drawer/
+  - <img width="2190" height="1126" alt="image" src="https://github.com/user-attachments/assets/d5d826c3-57f4-4403-b0a0-bd570f605d57" />
+
+  - AI Tool to fire up your job search: https://useapplai.com
 
 ### Quick Get to know
 LinkedIn: <a target="_blank" href="https://www.linkedin.com/in/sohailhaider/">Sohail Haider</a>
@@ -9,10 +15,6 @@ LinkedIn: <a target="_blank" href="https://www.linkedin.com/in/sohailhaider/">So
 - 📫 How to reach me: <a href="mailto:sohailhaider@icloud">sohailhaider@icloud.com</a>
 - 😄 Pronouns: he/him/his
 - ⚡ Fun fact: Full time DOTA/WoW & cricket lover.
-
-- Side Project:
-  - AI Tool to fire up your job search: https://useapplai.com
-  - A Simple Draw Board, smooth as butter :) : https://sohailhaider.github.io/drawer/
 
 ### My Github Stats:
 <p align="left">
