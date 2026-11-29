@@ -5,6 +5,8 @@
   - <img width="2190" height="1126" alt="image" src="https://github.com/user-attachments/assets/d5d826c3-57f4-4403-b0a0-bd570f605d57" />
 
   - AI Tool to fire up your job search: https://useapplai.com
+  - <img width="1265" height="1244" alt="image" src="https://github.com/user-attachments/assets/eedcd03b-b9d1-49c9-a706-064185df7531" />
+
 
 ### Quick Get to know
 LinkedIn: <a target="_blank" href="https://www.linkedin.com/in/sohailhaider/">Sohail Haider</a>
