@@ -2,7 +2,8 @@
 
 ### Side Projects:
   - A Simple Draw Board, smooth as butter: https://sohailhaider.github.io/drawer/
-  - <img width="2190" height="1126" alt="image" src="https://github.com/user-attachments/assets/d5d826c3-57f4-4403-b0a0-bd570f605d57" />
+  - <img width="2513" height="1300" alt="image" src="https://github.com/user-attachments/assets/2ecb1d57-04c8-456a-ae92-ffd328458916" />
+
 
   - AI Tool to fire up your job search: https://useapplai.com
   - <img width="1265" height="1244" alt="image" src="https://github.com/user-attachments/assets/eedcd03b-b9d1-49c9-a706-064185df7531" />
